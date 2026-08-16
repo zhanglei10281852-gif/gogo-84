@@ -414,7 +414,7 @@ func verdict(command string, assessment pipeline.Assessment) int {
 			return ExitVerdict
 		}
 	case "interlock":
-		if assessment.Summary.GasTripCount > 0 {
+		if assessment.Summary.TrippedCircuits > 0 {
 			return ExitVerdict
 		}
 	case "personnel":
